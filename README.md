@@ -1,1 +1,2 @@
-# imdb-sentiment-analysis-capstone.
+# IMDb Movie Reviews Sentiment Analysis Capstone
+This repository contains my First Secondary Capstone Project focusing on sentiment analysis using the IMDb Movie Reviews dataset. The project explores how machine learning models process, analyze, and automatically classify raw text as positive or negative. It implements traditional machine learning models (Logistic Regression, Random Forest, and KNN) alongside optimized Sequential Neural Networks to compare accuracy and training efficiency.
